@@ -1,0 +1,23 @@
+{
+  "fields": [
+    {
+      "type": "text",
+      "label": "Full Name",
+      "required": true
+    },
+    {
+      "type": "number",
+      "label": "Age",
+      "required": true
+    },
+    {
+      "type": "dropdown",
+      "label": "Gender",
+      "options": ["Male", "Female", "Other"]
+    },
+    {
+      "type": "checkbox",
+      "label": "Accept Terms & Conditions"
+    }
+  ]
+}
